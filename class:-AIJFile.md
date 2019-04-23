@@ -1,1 +1,3 @@
-WORK IN PROGRESS
+**WORK IN PROGRESS**
+
+AIJFile objects represent output text files from AstroImageJ. They have properties like the name of the file, the filter in which the images whose data is in that file were taken, which apertures contain which target stars, and which apertures contain which comparison/reference stars (and their known magnitudes). This information is all encoded in an AIJFile object when the object is created.
